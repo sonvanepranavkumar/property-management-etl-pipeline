@@ -90,6 +90,8 @@ The Gold layer supports analysis of:
 
 A Power BI dashboard provides data quality reporting through cards, charts and summary tables, helping users analyse clean and rejected records.
 
+<img width="1327" height="740" alt="Property Management ETL Pipeline Dashboard" src="https://github.com/user-attachments/assets/2a1d6c53-07bb-4ff4-8e08-68ac4e5f58ff" />
+
 ## Future Improvements
 
 - Unit tests for data validation and rejection logic
