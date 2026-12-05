@@ -41,7 +41,7 @@ def validate_expenses(transformed_expenses_df):
         )
 
         # Flag over 500 character descriptions
-        .withColumn("invalid_description", F.length(F.col("Description")) > 500)
+        .withColumn("invalid_description", F.col("Description").isNotNull() & (F.length(F.col("Description")) > 500))
 
         # Flag missing or or not positive expense amounts
         .withColumn("invalid_amount", F.col("Amount").isNull() | (F.col("Amount") <= 0))
