@@ -1,0 +1,68 @@
+Id,Address,Rent,Status,LandlordId
+1,"7 Albert Street, Manchester, M9 4JF",975.00,Occupied,15
+2,"152 Kings Road, Manchester, M2 1DH",1375.00,Occupied,1
+3,"184 Elm Grove, Bristol, BS23 9SJ",2075.00,  occupied ,13
+4,"195 York Road, Leeds, LS6 7PL",1125.00,Occupied,13
+5,"27 Station Road, Sheffield, S13 2QQ",1475.00,Vacant,12
+6,"  138 Station Road, Leicester, LE13 2XN  ",1800.00,Occupied,12
+7,"12 Elm Grove, Manchester, M8 5DJ",950.00,Occupied,8
+8,"42 Mill Lane, Sheffield, S12 4LD",1175.00,Occupied,4
+9,"119 Kings Road, Birmingham, B9 9JP",825.00,Occupied,1
+10,"103 Park Avenue, Sheffield, S3 4YP",1325.00,Occupied,7
+11,"37 Park Avenue, Leicester, LE5 4XX",1475.00,Occupied,7
+12,"93 Victoria Road, Liverpool, L5 9UD",800.00,Vacant,3
+13,"203 Elm Grove, Birmingham, B14 2RR",2125.00,Occupied,9
+14,"175 Albert Street, Leeds, LS4 9LP",1000.00,Occupied,3
+15,"1 Albert Street, Leicester, LE24 5WG",2250.00,Vacant,14
+16,"216 Elm Grove, Nottingham, NG17 4FQ",1150.00,Occupied,13
+17,"154 Mill Lane, Leeds, LS16 1EQ",1625.00,Occupied,4
+18,"22 Albert Street, Manchester, M16 2XF",1050.00,Occupied,9
+19,"68 Manor Way, Birmingham, B28 7HX",1275.00,Occupied,7
+20,"113 Bridge Street, Sheffield, S17 8EJ",1350.00,Occupied,1
+21,"151 Victoria Road, Bristol, BS1 2BJ",850.00,Vacant,14
+22,"19 Manor Way, Sheffield, S8 5UH",2375.00,Occupied,15
+23,"63 York Road, Leicester, LE16 7HE",950.00,Occupied,6
+24,"106 Queens Drive, Liverpool, L28 1EB",1925.00,Occupied,13
+25,"64 Victoria Road, Manchester, M7 9TF",2000.00,Occupied,8
+26,"20 Queens Drive, Bristol, BS26 9EB",2375.00,Vacant,2
+27,"43 Kings Road, Bristol, BS16 8HR",825.00,Occupied,1
+28,"68 Bridge Street, Liverpool, L26 8NS",2200.00,Occupied,5
+29,"15 Oak Close, Bristol, BS24 9BP",825.00,Occupied,8
+30,"15 Manor Way, Birmingham, B3 3DZ",850.00,Occupied,4
+31,"31 Bridge Street, Liverpool, L19 4YZ",775.00,Occupied,7
+32,"67 Victoria Road, Sheffield, S22 6JL",1900.00,Occupied,11
+33,"118 Mill Lane, Nottingham, NG25 2AT",950.00,Occupied,4
+34,"34 Bridge Street, Nottingham, NG12 2JQ",1550.00,Occupied,14
+35,"157 York Road, Nottingham, NG21 9AX",1600.00,Vacant,2
+36,"68 Station Road, Birmingham, B4 9FL",1550.00,Occupied,12
+37,"53 Elm Grove, Sheffield, S21 5WU",1450.00,Vacant,14
+38,"24 Elm Grove, Leeds, LS14 5BA",1700.00,Occupied,11
+39,"42 Albert Street, Nottingham, NG15 9SX",675.00,Occupied,15
+40,"140 High Street, Birmingham, B27 6YX",1100.00,Occupied,1
+41,"94 Bridge Street, Nottingham, NG26 1QH",1425.00,Occupied,6
+42,"159 Albert Street, Liverpool, L5 4GG",1950.00,Occupied,12
+43,"201 Bridge Street, Sheffield, S14 4LG",975.00,Occupied,1
+44,"57 Victoria Road, Leicester, LE27 8QN",1375.00,Occupied,11
+45,"103 Mill Lane, Bristol, BS9 2LQ",2275.00,Occupied,14
+46,"8 Station Road, Sheffield, S9 3YL",750.00,Occupied,7
+47,"187 York Road, Sheffield, S11 7ZW",1000.00,Occupied,10
+48,"66 High Street, Bristol, BS23 7AW",2350.00,Occupied,12
+49,"94 Kings Road, Bristol, BS3 6ZP",1025.00,Occupied,5
+50,"171 Kings Road, Nottingham, NG11 7NX",1050.00,Occupied,11
+51,"174 Albert Street, Liverpool, L6 5RX",650.00,Occupied,4
+52,"202 Oak Close, Liverpool, L20 6TT",2050.00,Occupied,9
+53,"204 Bridge Street, Leicester, LE26 3DN",2275.00,Occupied,10
+54,"24 Green Lane, Sheffield, S25 4NJ",1275.00,Occupied,1
+55,"122 Oak Close, Bristol, BS28 2TS",1250.00,Occupied,7
+56,"103 Victoria Road, Leicester, LE5 1ES",1350.00,Occupied,12
+57,"13 Manor Way, Leicester, LE8 2TF",2125.00,Occupied,9
+58,"194 Bridge Street, Sheffield, S15 9SX",2075.00,Vacant,12
+59,"116 Park Avenue, Leicester, LE25 4LW",2200.00,Occupied,5
+60,"20 Albert Street, Leicester, LE10 4LP",1650.00,Vacant,2
+,"1 Missing Id Road, Leeds, LS1 1AA",900.00,Occupied,3
+12,"99 Duplicate Street, Leeds, LS2 2BB",1000.00,Vacant,4
+61,"5 Zero Rent Lane, Bristol, BS1 1AA",0,Vacant,2
+62,,1200.00,Occupied,5
+63,"8 Unknown Status Road, Leeds, LS3 3CC",1100.00,Under Offer,6
+64,"14 No Landlord Close, Sheffield, S1 1AA",950.00,Vacant,-1
+65,"22 Text Rent Way, Leicester, LE1 1AA",abc,Occupied,7

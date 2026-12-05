@@ -1,0 +1,246 @@
+Id,Category,Description,Amount,ExpenseDate,PropertyId
+1,Cleaning,Carpet cleaning,245.21,2026-11-02,1
+2,Compliance,EPC certificate,126.88,2024-03-14,1
+3,Utilities,Water bill during void period,185.77,2025-06-18,1
+4,Compliance,EPC certificate,82.39,2022-06-23,1
+5,Repairs,Leaking tap fixed,805.37,2023-01-10,2
+6,Utilities,Water bill during void period,99.03,2025-05-06,2
+7,Utilities,Communal electricity,122.11,2025-07-25,2
+8,Utilities,Water bill during void period,172.35,2023-08-15,2
+9,Repairs,Boiler repair,768.14,2026-11-08,3
+10,Maintenance,Repainting hallway,269.12,2026-07-28,3
+11,Utilities,Water bill during void period,110.52,2024-05-01,3
+12,Repairs,Leaking tap fixed,494.77,2025-03-03,3
+13,Insurance,Landlord buildings insurance,546.95,2023-04-06,3
+14,Compliance,Smoke alarm check,164.45,2026-03-01,3
+15,Compliance,EPC certificate,162.99,2022-08-22,4
+16,Management Fee,Tenant find fee,518.94,2022-03-27,4
+17,Repairs,Leaking tap fixed,502.75,2026-02-16,5
+18,Repairs,Boiler repair,703.48,2024-07-10,5
+19,Repairs,Leaking tap fixed,1231.20,2026-05-08,5
+20,Compliance,Smoke alarm check,91.54,2025-11-12,5
+21,Maintenance,Gutter cleaning,491.05,2026-05-27,5
+22,Insurance,Landlord buildings insurance,332.12,2024-12-26,6
+23,Cleaning,Carpet cleaning,337.62,2023-08-23,6
+24,Compliance,EICR electrical inspection,242.93,2025-10-23,6
+25,Management Fee,Tenant find fee,788.32,2024-04-22,6
+26,Maintenance,Gutter cleaning,121.90,2025-12-07,6
+27,Insurance,Contents insurance,410.05,2026-08-24,6
+28,Cleaning,Carpet cleaning,207.52,2023-07-05,7
+29,Cleaning,End of tenancy clean,194.74,2026-06-16,7
+30,Cleaning,Carpet cleaning,208.22,2023-07-24,7
+31,Utilities,Communal electricity,152.91,2023-11-02,7
+32,Utilities,Water bill during void period,173.77,2025-07-24,7
+33,Management Fee,Tenant find fee,752.87,2024-12-30,7
+34,Insurance,Contents insurance,437.24,2023-10-24,8
+35,Maintenance,Garden maintenance,540.73,2025-03-05,8
+36,Management Fee,Tenant find fee,73.68,2022-04-10,8
+37,Management Fee,Letting agent monthly fee,893.14,2022-11-20,8
+38,Utilities,,184.15,2023-02-19,8
+39,Maintenance,,193.45,2026-11-26,9
+40,Cleaning,Carpet cleaning,262.77,2024-01-09,9
+41,Cleaning,Carpet cleaning,278.76,2022-12-05,9
+42,Management Fee,Letting agent monthly fee,651.11,2023-04-25,9
+43,Maintenance,Gutter cleaning,330.89,2024-09-03,10
+44,Utilities,Water bill during void period,167.99,2022-01-20,10
+45,Cleaning,End of tenancy clean,189.60,2022-09-28,11
+46,Cleaning,Carpet cleaning,185.57,2026-07-09,11
+47,Insurance,Landlord buildings insurance,481.54,2022-10-08,11
+48,Cleaning,End of tenancy clean,248.68,2022-10-20,11
+49,Maintenance,Gutter cleaning,391.72,2024-06-20,11
+50,Utilities,Communal electricity,40.17,2025-06-15,12
+51,Repairs,Damp treatment,1116.61,2022-10-14,12
+52,Insurance,Landlord buildings insurance,296.46,2024-05-29,12
+53,Maintenance,Garden maintenance,476.22,2025-02-07,13
+54,Cleaning,Carpet cleaning,143.42,2022-02-24,13
+55,Compliance,EPC certificate,182.77,2023-01-22,14
+56,Management Fee,,475.71,2026-06-14,14
+57,Repairs,Damp treatment,180.84,2023-05-09,14
+58,Repairs,,267.42,2024-01-10,14
+59,Management Fee,Tenant find fee,518.94,2026-09-15,14
+60,Maintenance,Annual boiler service,49.35,2026-04-12,14
+61,Repairs,Boiler repair,1427.13,2023-06-21,15
+62,Utilities,Water bill during void period,99.13,2024-11-03,15
+63,Repairs,Damp treatment,296.81,2025-08-04,16
+64,Repairs,Leaking tap fixed,1463.53,2023-09-27,16
+65,Maintenance,Annual boiler service,213.69,2025-01-03,16
+66,Utilities,,66.76,2026-02-03,16
+67,Maintenance,,104.95,2022-06-26,16
+68,Compliance,EICR electrical inspection,82.69,2022-04-23,17
+69,Cleaning,End of tenancy clean,219.07,2022-10-09,17
+70,Insurance,Contents insurance,258.47,2024-12-07,17
+71,Maintenance,Garden maintenance,450.44,2026-03-16,17
+72,Repairs,Broken window replaced,1226.09,2026-04-29,17
+73,Insurance,Landlord buildings insurance,413.19,2024-12-08,17
+74,Insurance,Landlord buildings insurance,352.81,2022-04-24,18
+75,Insurance,Landlord buildings insurance,287.35,2026-05-03,18
+76,Compliance,Gas safety certificate,106.46,2022-01-06,18
+77,Utilities,Communal electricity,56.32,2024-01-16,18
+78,Management Fee,Tenant find fee,248.59,2022-03-14,18
+79,Maintenance,Garden maintenance,191.90,2024-05-02,18
+80,Compliance,Gas safety certificate,94.08,2024-02-03,19
+81,Management Fee,,861.43,2024-11-22,19
+82,Utilities,Water bill during void period,82.28,2026-11-09,20
+83,Compliance,EICR electrical inspection,115.40,2024-07-24,20
+84,Cleaning,Carpet cleaning,243.84,2025-06-29,21
+85,Utilities,Communal electricity,51.35,2026-05-02,21
+86,Utilities,Water bill during void period,136.29,2022-02-18,21
+87,Cleaning,,90.38,2022-01-20,21
+88,Management Fee,Letting agent monthly fee,232.36,2026-02-20,22
+89,Maintenance,Annual boiler service,584.63,2024-05-09,22
+90,Maintenance,Annual boiler service,555.91,2025-12-28,22
+91,Management Fee,Tenant find fee,445.10,2024-11-30,22
+92,Cleaning,End of tenancy clean,255.68,2022-06-23,22
+93,Repairs,Roof tiles replaced,1020.67,2025-04-27,23
+94,Maintenance,Garden maintenance,558.58,2023-04-30,23
+95,Utilities,Water bill during void period,80.66,2025-12-06,23
+96,Insurance,Landlord buildings insurance,243.97,2023-04-24,23
+97,Management Fee,Letting agent monthly fee,198.07,2025-04-12,23
+98,Insurance,Contents insurance,633.38,2024-04-12,24
+99,Maintenance,Garden maintenance,517.39,2024-07-14,24
+100,Repairs,Broken window replaced,1253.47,2022-11-19,24
+101,Cleaning,Carpet cleaning,128.56,2025-05-20,24
+102,Cleaning,,193.02,2023-05-24,24
+103,Cleaning,End of tenancy clean,98.08,2023-09-05,25
+104,Utilities,Communal electricity,41.58,2026-10-17,25
+105,Management Fee,Letting agent monthly fee,111.80,2026-06-14,26
+106,Management Fee,Tenant find fee,372.68,2023-04-01,26
+107,Compliance,Gas safety certificate,64.14,2025-04-15,27
+108,Repairs,Roof tiles replaced,1229.20,2023-02-09,27
+109,Management Fee,Letting agent monthly fee,95.86,2026-08-26,28
+110,Utilities,Water bill during void period,168.79,2022-04-14,28
+111,Utilities,Water bill during void period,55.24,2022-03-02,29
+112,Maintenance,Repainting hallway,534.72,2023-01-19,29
+113,Repairs,Leaking tap fixed,999.14,2025-06-11,29
+114,Utilities,Water bill during void period,35.67,2024-04-23,29
+115,Insurance,Landlord buildings insurance,482.05,2024-02-24,29
+116,Maintenance,,344.45,2025-07-15,30
+117,Repairs,Broken window replaced,761.15,2024-02-23,30
+118,Management Fee,Tenant find fee,386.24,2024-09-19,30
+119,Maintenance,Gutter cleaning,56.41,2022-02-23,30
+120,Management Fee,Tenant find fee,504.72,2026-05-14,30
+121,Management Fee,,878.14,2025-04-11,30
+122,Maintenance,Annual boiler service,467.87,2025-09-07,31
+123,Maintenance,Repainting hallway,238.69,2025-03-25,31
+124,Maintenance,Garden maintenance,551.83,2023-04-30,32
+125,Repairs,Damp treatment,880.32,2025-12-11,32
+126,Compliance,Smoke alarm check,163.00,2023-01-21,32
+127,Utilities,Communal electricity,130.29,2022-03-19,33
+128,Repairs,Broken window replaced,1383.41,2024-12-14,33
+129,Maintenance,Gutter cleaning,554.52,2026-07-10,33
+130,Repairs,Leaking tap fixed,1179.60,2022-02-14,34
+131,Management Fee,Letting agent monthly fee,373.82,2024-12-13,34
+132,Cleaning,Carpet cleaning,168.46,2024-03-21,34
+133,Maintenance,Repainting hallway,483.43,2022-11-19,34
+134,Cleaning,Carpet cleaning,148.04,2023-10-12,35
+135,Compliance,EPC certificate,199.46,2026-07-27,35
+136,Insurance,Landlord buildings insurance,625.93,2022-09-18,35
+137,Compliance,Gas safety certificate,94.60,2024-03-12,35
+138,Insurance,,283.82,2026-07-15,35
+139,Repairs,Boiler repair,417.95,2024-10-13,36
+140,Insurance,Landlord buildings insurance,566.18,2022-12-10,36
+141,Cleaning,Carpet cleaning,206.12,2025-08-01,36
+142,Insurance,Landlord buildings insurance,344.73,2023-03-06,36
+143,Management Fee,Letting agent monthly fee,384.19,2022-08-10,36
+144,Cleaning,,319.98,2024-05-09,36
+145,Utilities,Communal electricity,170.04,2023-12-21,37
+146,Management Fee,Letting agent monthly fee,196.63,2026-11-05,37
+147,Repairs,Broken window replaced,108.51,2026-06-25,37
+148,Insurance,Landlord buildings insurance,597.33,2022-08-03,37
+149,Maintenance,Annual boiler service,229.25,2026-02-08,37
+150,Utilities,Communal electricity,131.28,2025-12-13,38
+151,Utilities,Water bill during void period,60.97,2022-11-18,38
+152,Maintenance,Garden maintenance,409.93,2024-04-18,38
+153,Insurance,Contents insurance,448.73,2023-05-02,38
+154,Management Fee,Tenant find fee,63.21,2024-10-02,38
+155,Repairs,Damp treatment,762.07,2023-08-27,38
+156,Repairs,Broken window replaced,1467.42,2023-02-28,39
+157,Utilities,Water bill during void period,107.42,2026-09-25,39
+158,Repairs,Leaking tap fixed,606.85,2025-08-07,40
+159,Utilities,Communal electricity,71.08,2024-01-27,40
+160,Utilities,Water bill during void period,123.74,2023-06-24,40
+161,Maintenance,Annual boiler service,88.00,2026-03-21,40
+162,Management Fee,Letting agent monthly fee,525.03,2025-01-13,41
+163,Management Fee,Tenant find fee,871.13,2024-03-03,41
+164,Cleaning,,238.91,2026-11-11,41
+165,Maintenance,Repainting hallway,545.56,2024-09-02,41
+166,Compliance,EICR electrical inspection,82.85,2025-03-15,42
+167,Management Fee,Letting agent monthly fee,876.62,2024-07-08,42
+168,Maintenance,Repainting hallway,153.07,2022-03-29,43
+169,Management Fee,Tenant find fee,328.59,2025-07-08,43
+170,Cleaning,Carpet cleaning,234.65,2026-07-12,43
+171,Insurance,Contents insurance,611.07,2026-10-21,44
+172,Repairs,Damp treatment,822.04,2026-05-30,44
+173,Utilities,Communal electricity,124.15,2022-08-19,44
+174,Compliance,,79.04,2026-04-03,44
+175,Repairs,Broken window replaced,1311.81,2025-02-26,44
+176,Insurance,Contents insurance,448.85,2024-04-21,44
+177,Repairs,Leaking tap fixed,957.91,2022-12-19,45
+178,Cleaning,Carpet cleaning,321.29,2025-11-21,45
+179,Insurance,Contents insurance,612.79,2025-11-15,45
+180,Insurance,Contents insurance,326.15,2022-02-11,45
+181,Management Fee,Letting agent monthly fee,876.90,2024-10-03,45
+182,Maintenance,,288.14,2023-09-08,46
+183,Management Fee,Tenant find fee,568.18,2023-10-20,46
+184,Repairs,Roof tiles replaced,1132.14,2023-01-20,46
+185,Management Fee,Letting agent monthly fee,115.12,2024-02-05,47
+186,Cleaning,End of tenancy clean,135.17,2024-11-03,47
+187,Management Fee,Letting agent monthly fee,87.78,2023-02-16,47
+188,Repairs,Broken window replaced,603.06,2024-01-09,47
+189,Utilities,Communal electricity,144.21,2024-10-31,47
+190,Maintenance,Repainting hallway,139.45,2024-02-02,47
+191,Compliance,EICR electrical inspection,219.15,2025-02-03,48
+192,Insurance,Landlord buildings insurance,313.98,2026-03-14,48
+193,Utilities,Communal electricity,174.99,2022-04-12,48
+194,Cleaning,Carpet cleaning,259.41,2023-04-07,48
+195,Compliance,Gas safety certificate,150.08,2022-02-11,48
+196,Cleaning,End of tenancy clean,148.18,2022-12-21,49
+197,Compliance,,195.42,2026-07-07,49
+198,Cleaning,Carpet cleaning,311.41,2025-08-09,49
+199,Insurance,Contents insurance,454.71,2023-03-23,50
+200,Repairs,,1452.41,2024-11-13,50
+201,Management Fee,Tenant find fee,310.72,2024-02-06,50
+202,Repairs,Broken window replaced,989.64,2024-09-13,50
+203,Management Fee,Tenant find fee,218.22,2023-07-22,50
+204,Management Fee,Tenant find fee,614.85,2023-05-08,51
+205,Cleaning,Carpet cleaning,349.34,2022-10-14,51
+206,Insurance,Landlord buildings insurance,454.02,2024-05-07,51
+207,Compliance,EICR electrical inspection,190.40,2026-07-30,51
+208,Cleaning,Carpet cleaning,221.90,2026-05-27,51
+209,Management Fee,Letting agent monthly fee,306.78,2022-12-15,51
+210,Maintenance,Gutter cleaning,570.28,2026-02-26,52
+211,Insurance,Contents insurance,284.96,2025-09-02,52
+212,Management Fee,Tenant find fee,372.21,2023-09-21,52
+213,Compliance,Gas safety certificate,149.40,2023-08-26,52
+214,Management Fee,Letting agent monthly fee,456.66,2025-07-23,52
+215,Compliance,Smoke alarm check,160.67,2022-09-03,53
+216,Utilities,Communal electricity,49.04,2022-04-21,53
+217,Maintenance,Repainting hallway,120.21,2023-12-03,53
+218,Management Fee,Letting agent monthly fee,323.27,2022-06-15,54
+219,Repairs,Leaking tap fixed,1160.89,2022-01-10,54
+220,Maintenance,Repainting hallway,479.72,2025-03-26,54
+221,Maintenance,Repainting hallway,265.90,2025-06-12,55
+222,Utilities,Communal electricity,152.87,2024-02-25,55
+223,Insurance,Landlord buildings insurance,188.42,2026-03-31,56
+224,Repairs,Leaking tap fixed,1064.81,2025-07-07,56
+225,Insurance,Contents insurance,258.50,2022-09-22,57
+226,Management Fee,Tenant find fee,442.98,2022-04-04,57
+227,Compliance,Smoke alarm check,228.72,2025-05-06,57
+228,Maintenance,,314.50,2023-12-03,57
+229,Maintenance,Gutter cleaning,165.62,2026-07-21,58
+230,Maintenance,Gutter cleaning,108.97,2023-03-09,58
+231,Cleaning,Carpet cleaning,317.90,2025-08-25,58
+232,Management Fee,Letting agent monthly fee,616.05,2024-12-31,59
+233,Cleaning,End of tenancy clean,198.36,2026-09-09,59
+234,Utilities,Water bill during void period,147.83,2022-09-11,59
+235,Maintenance,Annual boiler service,208.63,2025-11-24,59
+236,Cleaning,End of tenancy clean,198.89,2024-12-01,60
+237,Repairs,Boiler repair,481.44,2024-11-13,60
+,Repairs,No id,120.00,2024-04-01,1
+7,Repairs,Duplicate id,130.00,2024-04-01,1
+238,,Missing category,140.00,2024-04-01,2
+239,Repairs,xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,150.00,2024-04-01,2
+240,Repairs,Zero amount,0.00,2024-04-01,3
+241,Repairs,No date,160.00,,3
+242,Repairs,No property,170.00,2024-04-01,
+243,Cleaning,Text amount,lots,2024-04-01,4
