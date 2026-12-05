@@ -59,7 +59,7 @@ An end to end data engineering project built using Python, PySpark, Azure Databr
 4. Create an **Access Connector for Azure Databricks** with a system assigned managed identity
 5. Give the access connector the **Storage Blob Data Contributor** role on the storage account
 6. In Databricks, create a storage credential called `property_storage_cred` using the access connector's resource ID
-7. Run the `setup/00_unity_catalog_setup` notebook to create the external locations, catalog, schema and landing zone volume (safe to re-run)
+7. Run the `notebooks/00_unity_catalog_setup` notebook to create the external locations, catalog, schema and landing zone volume (safe to re-run)
 8. Upload the CSV files from `data/` to `landing/landing_zone/`
 
 ### Running the Pipeline
