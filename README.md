@@ -8,6 +8,7 @@ An end to end data engineering project built using Python, PySpark, Azure Databr
 - Runs on Azure Databricks with data stored in Azure Data Lake Storage Gen2
 - Secure storage access through an Access Connector (managed identity) registered as a Unity Catalog storage credential, with no keys or secrets in code
 - Unity Catalog external locations and an external volume for the CSV landing zone
+- Incremental, idempotent Bronze ingestion with Auto Loader and checkpointing, recording the source file and load time for each record
 - Notebooks run on Databricks serverless compute
 - Code linked to Databricks through a Git folder
 - Data cleansing, standardisation and schema validation
@@ -15,7 +16,7 @@ An end to end data engineering project built using Python, PySpark, Azure Databr
 - Lease date validation and rejection reason tracking
 - Separation of clean and rejected records
 - Medallion Architecture using Bronze, Silver and Gold layers
-- Delta Lake MERGE upserts into clean and analytics tables
+- Delta Lake MERGE upserts into clean and analytics tables, so the pipeline can be re-run without creating duplicates
 - Gold layer analytics for property occupancy, average lease duration, rent payments and expenses
 - Reusable Python modules for transformation and validation logic
 - pytest unit tests for data transformations
@@ -38,7 +39,7 @@ An end to end data engineering project built using Python, PySpark, Azure Databr
 
 ## Architecture
 
-- **Bronze Layer (raw tables):** Ingests raw data from CSV landing files
+- **Bronze Layer (raw tables):** Incrementally ingests new CSV files from the landing zone with Auto Loader, recording the source file and load time
 - **Silver Layer (clean and rejected tables):** Cleans, standardises and validates data, separating clean and rejected records
 - **Gold Layer (analytics tables):** Stores analytics ready datasets for property management reporting
 - **Power BI:** Visualises data quality metrics
@@ -59,7 +60,7 @@ An end to end data engineering project built using Python, PySpark, Azure Databr
 4. Create an **Access Connector for Azure Databricks** with a system assigned managed identity
 5. Give the access connector the **Storage Blob Data Contributor** role on the storage account
 6. In Databricks, create a storage credential called `property_storage_cred` using the access connector's resource ID
-7. Run the `notebooks/00_unity_catalog_setup` notebook to create the external locations, catalog, schema and landing zone volume (safe to re-run)
+7. Run the `notebooks/00_unity_catalog_setup` notebook to create the external locations, catalog, schema, landing zone volume and checkpoints volume (safe to re-run)
 8. Upload each CSV file from `data/` to its own folder in `landing/landing_zone/`:
    - `properties/properties.csv`
    - `tenants/tenants.csv`
@@ -108,7 +109,6 @@ A Power BI dashboard provides data quality reporting through cards, charts and s
 
 ## Future Improvements
 
-- Incremental, idempotent Bronze ingestion with Auto Loader
 - Reconciliation check that total records equal clean plus rejected records
 - Unit tests for data validation and rejection logic
 - Databricks Jobs and Asset Bundles for automated, scheduled deployment
